@@ -51,7 +51,7 @@ lazy val sbtKubuszok = (project in file("."))
     // cross-compile
     addSbtPlugin("com.indoorvivants" % "sbt-commandmatrix" % "0.2.0"),
     addSbtPlugin("org.scala-js" % "sbt-scalajs" % "1.23.0"),
-    addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.13"),
+    addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.14"),
     // publishing
     addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.4.0"),
     // MiMa
